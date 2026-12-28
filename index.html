@@ -1,155 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TwistUg | Logistics</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TwistUg | Logistics</title>
+  <meta name="description" content="Road freight for your business.">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="site.js" defer></script>
 </head>
 <body>
-    <section class="nav-bar">
-        <div class="Home">
-            <img src="Images/Logo/Asset 1.png" alt="TwistUg - We deliver trust" class="logo">
-            <nav>
-                <ul>
-                    <li><a href="#Hero">Home</a></li>
-                    <li><a href="#Aboutus">About us</a></li>
-                    <li><a href="#Services">Services</a></li>
-                </ul>
-            </nav>
-            <a class="btn" href="#Form">Get Quote</a>
-
-        </div>
-    </section>
-
-    <!-- hero -->
-    <section class="hero" id="Hero">
-        <div class="hero1">
-            <h1>Hassle-Free Logistics</h1>
-            <p>We Believe in Logistics that work for everyone</p>
-            <a class="btn" href="#Form">Get Quote</a>
-        </div>
-    </section>
-
-    <section class="Aboutus" id="Aboutus">
-        <div class="content">
-            <div class="left">
-                <p>Experience Trusted  Communication Services</p>
-                <h2>Secure, Safe and Trusted Logistics Services</h2>
-            </div>
-            <div class="right">
-                <h2>Our commitment to safety and security is unmatched, and our customers trust us as the premier logistics provider for secure and reliable transportation services nationwide</h2>
-            </div>
-        </div>
-        <div class="services">
-            <div class="cards">
-                <div class="card1">
-                    <img src="Images/truck-solid-48.png" alt="">
-                    <h3>Customized Logistics Solutions</h3>
-                    <p>We offer a wide range of customizable logistics solutions tailored to your specific needs and preferences.</p>
-                </div>
-                <div class="card2">
-                    <img src="Images/globe-regular-48.png" alt="">
-                    <h3>Efficient Transportation</h3>
-                    <p>With our efficient transportation solutions, we help you reduce your transportation costs and improve your logistics efficiency.</p>
-                </div>
-
-            </div>
-            <div class="image">
-                <img src="Images/Forklift.png" alt="">
-            </div>
-
-        </div>
-
-    </section>
-
-    <section class="About">
-        <div class="container">
-            <img src="Images/contract.svg" alt="">
-        </div>
-        <div class="container2">
-            <h3>About Our Company</h3>
-            <h2>TRUSTED LOGISTIC SERVICE PROVIDER</h2>
-            <p> <img src="Images/bx-check (1).svg" alt="">Customized, Reliable Transportation Solutions</p>
-            <p> <img src="Images/bx-check (1).svg" alt="">Dedicated Customer Service Support</p>
-            <p> <img src="Images/bx-check (1).svg" alt="">Secure, On-Time, Budget-Friendly Shipping</p>
-            <p> <img src="Images/bx-check (1).svg" alt="">Building Lasting Client Relationships</p>
-
-            <div class="text">
-                <p>At TwistUg, we are dedicated to providing customized, reliable transportation solutions that meet the unique needs of our clients. Contact us today to learn more about how we can help you with your logistics needs.</p>
-                <a class="btn" href="#Form">Get Quote</a>
-            </div>
-        </div>
-
-    </section>
-
-    <!-- services -->
-    <section class="whatWeDo" id="Services">
-        <div class="Top-text">
-            <h3>Our Services</h3>
-            <h2>Services We Provide</h2>
-        </div>
-        <div class="columns">
-            <div class="card_1">
-                <h3>Expedited Shipping Services</h3>
-                <p>At TwistUg, we are able to provide expedited shipping services that are tailored to meet the specific needs of your business. Whether you have urgent or time-sensitive shipments, we can ensure that your goods arrive at their destination on time, every time</p>
-            </div>
-            <div class="card_1">
-                <h3>Less-Than-Truckload (LTL) Services</h3>
-                <p>For smaller shipments, our less-than-truckload (LTL) services provide a cost-effective and efficient transportation solution. We can consolidate shipments from multiple businesses and deliver them to their respective destinations, saving you time and money on shipping costs.</p>
-            </div>
-            <div class="card_1">
-                <h3>White-Glove Delivery</h3>
-                <p>This service involves providing extra care and attention to delicate or high-value shipments, including specialized handling, protective packaging, and in-home delivery and setup.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- signup -->
-     <section class="SignUp">
-        <div class="left-col">
-            <h3>Get a free quote for your shipping needs today.</h3>
-            <h2>Streamline your logistics with TwistUg</h2>
-            <p> <img src="Images/bx-check (1).svg" alt="">Customized, Reliable Transportation Solutions</p>
-            <p> <img src="Images/bx-check (1).svg" alt="">Dedicated Customer Service Support</p>
-            <p> <img src="Images/bx-check (1).svg" alt="">Secure, On-Time, Budget-Friendly Shipping</p>
-            <p> <img src="Images/bx-check (1).svg" alt="">Building Lasting Client Relationships</p>
-
-            <div class="text">
-                <p>At TwistUg, we are dedicated to providing customized, reliable transportation solutions that meet the unique needs of our clients. Contact us today to learn more about how we can help you with your logistics needs.</p>
-            </div>
-        </div>
-        <div class="right-col" id="Form" tabindex="-1">
-            <h2>Make Your Quote Here</h2>
-            <form name="submit-to-google-sheet">
-                <input type="text" name="Name" aria-label="Your Name" placeholder="Your Name" required>
-                <input type="email" name="Email" aria-label="Your Email" placeholder="Your Email" required>
-                <textarea name="Message" rows="6" aria-label="Your Message" placeholder="Your Message"></textarea>
-                <button type="submit" class="btn">Submit</button>
-            </form>
-            <span id="msg" role="status"></span>
-        </div>
-     </section>
-
-
-     <!-- Quote script -->
-     <script>
-        const scriptURL = 'https://script.google.com/macros/s/AKfycbyuqMxZvqVzygiN9EJV-zCHmNLd1jyC9PVk5HF-EA41v7H29PmTWB9FKcxFR6e2b-U5/exec'
-        const form = document.forms['submit-to-google-sheet']
-        const msg = document.getElementById("msg")
-
-        form.addEventListener('submit', e => {
-          e.preventDefault()
-          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-            .then(response => {
-                msg.innerHTML = "Message sent successfully"
-                setTimeout(function(){
-                    msg.innerHTML = ""
-                },5000)
-                form.reset
-            })
-            .catch(error => console.error('Error!', error.message))
-        })
-      </script>
+<header class="wrap">
+  <a href="index.html"><img src="Images/Logo/Asset%201.png" width="124" height="40" alt="TwistUg home"></a>
+  <button hidden id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  <nav id="menu" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="services.html">Services</a>
+      <a href="shipping.html">Shipping guide</a>
+      <a href="about.html">About us</a>
+      <a class="button" href="#Form">Get a quote</a>
+  </nav>
+</header>
+<main>
+  <section class="hero index">
+    <div class="wrap">
+      <div class="intro">
+        <h1>Freight that fits your schedule.</h1>
+        <p>Road freight for your business.</p>
+        <a class="button" href="#Form">Get a quote<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <div class="photo">
+        <img src="Images/road-1600.webp" srcset="Images/road-720.webp 720w, Images/road-1600.webp 1600w" sizes="(max-width: 760px) 90vw, 48vw" fetchpriority="high" alt="Freight truck on a forest road">
+      </div>
+    </div>
+  </section>
+  <section class="wrap block" id="options">
+  <h2 class="reveal">Shipping services</h2>
+  <div class="columns"><article class="reveal"><h3>Expedited shipping</h3><p>For urgent orders, tell us the latest time your goods can arrive. We use that deadline to plan pickup and transport.</p></article>
+<article class="reveal"><h3>Shared truckloads</h3><p>Shipping a few pallets? Less-than-truckload shipping lets you share truck space and transport costs with other businesses.</p></article>
+<article class="reveal"><h3>White-glove delivery</h3><p>For delicate or high-value goods, ask about protective packaging, careful handling and setup at the destination.</p></article></div>
+  <a class="button" href="services.html">Explore services<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+</section><section class="tint" id="Form">
+  <div class="wrap block split">
+    <div class="reveal">
+      <h2>Request a free quote</h2>
+      <p>Tell us where your shipment starts, where it needs to go and when it should arrive.</p>
+      <a class="link" href="shipping.html">What details should I include?</a>
+    </div>
+    <form action="https://script.google.com/macros/s/AKfycbyuqMxZvqVzygiN9EJV-zCHmNLd1jyC9PVk5HF-EA41v7H29PmTWB9FKcxFR6e2b-U5/exec" method="post">
+      <label>Your name<input name="Name" autocomplete="name" required></label>
+      <label>Email address<input type="email" name="Email" autocomplete="email" required></label>
+      <label>Shipment details<textarea name="Message" rows="4" required></textarea></label>
+      <button class="button" type="submit">Request a quote</button>
+      <p role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><strong>TwistUg</strong><a href="services.html">Services</a><a href="shipping.html">Shipping guide</a><a href="about.html">About us</a><a href="index.html#Form">Get a quote</a></div></footer>
 </body>
 </html>
